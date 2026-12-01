@@ -1,247 +1,226 @@
 {
- "date": "November 30, 2026",
- "dayOfWeek": "Monday",
- "regime": "Risk-On (Equities Lead, Metals and Energy Lag)",
- "regimeClass": "risk-on",
- "summary": "<strong>Risk-on recovery rolls on; equities lead, commodities lag.</strong> The Nasdaq reclaimed 27,000 and tagged 27,238 before closing 27,084 (up about 1.2%), the S&P held its stop and tapped 7,350, and VIX fell a third straight day to 22.12. Gold slipped under its 3,700 trend stop to the 3,650 round and crude broke the 82.56 prior low. A quiet, rangebound cash session on the first full day back from the holiday.",
+ "date": "December 1, 2026",
+ "dayOfWeek": "Tuesday",
+ "regime": "Risk-On (Equities Lead, Gold Lags)",
+ "regimeClass": "constructive",
+ "summary": "<strong>Risk-on came back, and this time it stuck.</strong> The Nasdaq added 1.8 percent and the S and P 1.0 percent, and both closed back above their hourly trend stops and their 50-hour averages, the first clean trend-repair close since the Friday flush. The VIX fell another 12 percent to 19.3 and broke back under 20, dropping the risk throttle out of its cautious band. Crude ripped 4.5 percent to reclaim the 84.16 stop it lost last week, so energy flipped from laggard to leader. Gold was the lone holdout, down half a percent and still under its stop and average. One honest caveat: the equity grind higher came on below-average volume, so this looks more like a quiet melt-up than a high-conviction surge.",
  "keyLevels": [
   {
    "label": "MNQ ATR Stop",
-   "value": "26,815",
-   "note": "long, trailing up"
+   "value": "27,233",
+   "note": "reclaimed, rising"
+  },
+  {
+   "label": "MNQ 50-hr avg",
+   "value": "27,126",
+   "note": "reclaimed support"
   },
   {
    "label": "MNQ Psych",
-   "value": "27,000",
-   "note": "reclaimed, now support"
-  },
-  {
-   "label": "MNQ AVWAP",
-   "value": "27,062",
-   "note": "close sitting on it"
+   "value": "27,500",
+   "note": "immediate support"
   },
   {
    "label": "MES ATR Stop",
-   "value": "7,309",
-   "note": "long, trailing up"
+   "value": "7,362",
+   "note": "reclaimed, rising"
   },
   {
-   "label": "MES Psych",
-   "value": "7,350",
-   "note": "tapped today"
+   "label": "MGC ATR Stop",
+   "value": "3,676",
+   "note": "overhead, still below"
   },
   {
-   "label": "MGC (Feb) ATR Stop",
-   "value": "3,700",
-   "note": "short, price below"
-  },
-  {
-   "label": "MGC Psych",
-   "value": "3,650",
-   "note": "close settled here"
+   "label": "MGC 50-hr avg",
+   "value": "3,656",
+   "note": "overhead cap"
   },
   {
    "label": "MCL ATR Stop",
-   "value": "84.16",
-   "note": "short, price below"
+   "value": "84.75",
+   "note": "reclaimed today"
   },
   {
-   "label": "MCL Psych",
-   "value": "82",
-   "note": "session pushing toward it"
+   "label": "MCL RTH High",
+   "value": "87.08",
+   "note": "breakout high"
   }
  ],
  "setups": [
   {
    "name": "TSMOM-20",
    "confidence": "High",
-   "entry": "Systematic trend-follow; long while price holds above the rising ATR stop",
-   "stop": "MNQ 26,815 / MES 7,309",
-   "t1": "Trend continuation (open target)",
+   "entry": "Long on a hold above the reclaimed hourly ATR stop and the 50-hour average",
+   "stop": "A 2-close loss of the ATR stop",
+   "t1": "Session high then the next round number",
    "rr": "Systematic",
-   "bias": "Indices are in a clean 1-hour uptrend above rising stops. Long bias while they hold."
-  },
-  {
-   "name": "AVWAP Bounce",
-   "confidence": "High",
-   "entry": "Long on a hold or bounce off session AVWAP in the uptrend",
-   "stop": "Below AVWAP / the 27,000 psych (MNQ)",
-   "t1": "Session high / prior swing",
-   "rr": "Systematic",
-   "bias": "MNQ and MES are sitting at or just above their session AVWAP. AVWAP as support favors the long continuation."
-  },
-  {
-   "name": "AVWAP Midrange",
-   "confidence": "Medium",
-   "entry": "Fade the opening-range edges back toward AVWAP, first hour only",
-   "stop": "Outside the opening range",
-   "t1": "AVWAP / opposite OR edge",
-   "rr": "Systematic",
-   "bias": "The opening range was wide (172 points on MNQ) and early trade chopped before resolving up. First-hour range plays only."
-  },
-  {
-   "name": "AVWAP Back Into Range",
-   "confidence": "Medium",
-   "entry": "Long on a full-body close back inside the OR after a break",
-   "stop": "Below the range low",
-   "t1": "Opposite side of the range / session high",
-   "rr": "Systematic",
-   "bias": "The back-in-range pattern printed (down-break then close back inside), but BIR is filtered out on Mondays, so it was look-only today."
+   "bias": "Trend repaired, both equity boards above the average"
   },
   {
    "name": "E3v2 Momentum Long",
    "confidence": "Medium",
-   "entry": "15-minute momentum breakout with the regime filter on",
-   "stop": "ATR-based below entry",
-   "t1": "Measured breakout target",
+   "entry": "Long on a volume expansion above the 50-hour average with ROC positive",
+   "stop": "Entry minus 2x ATR",
+   "t1": "Entry plus 4x ATR",
    "rr": "Systematic",
-   "bias": "Indices made new session highs, but ROC is near flat and volume is light, so the momentum read is weak."
+   "bias": "Regime filter open but volume under the 1.5 trigger, no signal yet"
+  },
+  {
+   "name": "AVWAP Bounce",
+   "confidence": "Medium",
+   "entry": "Long on a pullback that holds the session AVWAP in an uptrend",
+   "stop": "A close below the AVWAP",
+   "t1": "Session high",
+   "rr": "Systematic",
+   "bias": "Both indices above their AVWAPs, but no clean pullback today"
   }
  ],
  "activeIndicators": [
   "tsmom-20",
-  "avwap-bounce",
-  "hta-open"
+  "e3v2-momentum-long",
+  "avwap-bounce"
  ],
  "downloadLink": "https://your-download-link.com/EOD_Report.docx",
- "reportFileName": "pro-eod-report-2026-11-30.docx",
+ "reportFileName": "pro-eod-report-2026-12-01.docx",
  "event": {
-  "name": "No scheduled release (month-end, first full session after the holiday)",
+  "name": "No scheduled release drove the session (JOLTS passed quietly)",
   "type": "NONE",
   "consensus": "n/a",
   "actual": "n/a",
   "surprise": "n/a",
-  "nqReaction": "NQ reclaimed 27,000 and tagged 27,238 before easing to 27,084, up about 1.2% from Friday.",
-  "crossAsset": "VIX 23.81 to 22.12 (down 7%); gold -0.8% and under its 3,700 stop; crude -0.9% through the 82.56 prior low."
+  "nqReaction": "Risk-on continuation: NQ closed 27,572 (+1.8%) back above its hourly stop and its 50-hour average, the first clean trend-repair close since the Friday flush.",
+  "crossAsset": "ES +1.0%, Crude +4.5% (reclaimed its stop), Gold -0.5% (lone laggard, still below its stop), VIX -12% to 19.3 (back under 20)."
  },
  "atrStop": {
   "MNQ": {
-   "stop": "26,815",
-   "price": "27,084",
-   "gap": "+269",
+   "stop": 27232.68,
+   "price": 27572,
+   "gap": 339.32,
    "trend": "RISING",
    "status": "ABOVE"
   },
   "MES": {
-   "stop": "7,309",
-   "price": "7,346",
-   "gap": "+37",
+   "stop": 7362.09,
+   "price": 7418,
+   "gap": 55.91,
    "trend": "RISING",
    "status": "ABOVE"
   },
-  "MGC (Feb)": {
-   "stop": "3,700",
-   "price": "3,652",
-   "gap": "-48",
+  "MGC": {
+   "stop": 3675.72,
+   "price": 3634.9,
+   "gap": -40.82,
    "trend": "FALLING",
    "status": "BELOW"
   },
   "MCL": {
-   "stop": "84.16",
-   "price": "82.59",
-   "gap": "-1.57",
-   "trend": "FALLING",
-   "status": "BELOW"
+   "stop": 84.75,
+   "price": 86.27,
+   "gap": 1.52,
+   "trend": "RISING",
+   "status": "RECLAIMED"
   }
  },
  "observe": [
   {
-   "name": "(none in scope)",
-   "status": "n/a",
-   "note": "OBSERVE names sit outside the Net Alpha Pro curriculum and are not reported per report scope. Nothing inside the Net Alpha Pro stack beyond Section 6 triggered today."
+   "name": "GAP_NQ",
+   "status": "WATCH",
+   "note": "Outside Net Alpha Pro; watch-only, no signal today"
+  },
+  {
+   "name": "TSMOM252LO_NQ",
+   "status": "WATCH",
+   "note": "Outside Net Alpha Pro; watch-only, no signal today"
   }
  ],
  "risk": {
+  "throttle": "NORMAL",
   "throttleState": "NORMAL",
-  "ddProximity": "No live drawdown breach flagged. Volatility is falling and the index trend is clean.",
-  "dailyLossBudget": "Standard. Respect it; month-end flows can whip the last hour.",
-  "sizing": "Standard. Count a MNQ long and a MES long as one correlated position.",
-  "openRisk": "The index longs and the gold and crude shorts point opposite ways, so they are not a hedge; size each on its own.",
-  "note": "Week ahead: the data calendar restarts. ISM manufacturing Tuesday Dec 1, ADP and ISM services midweek, the monthly jobs report Friday Dec 4, and the next Fed decision in mid-December. Keep size measured into the first data prints after a quiet holiday week."
+  "note": "The VIX at 19.3 drops back into the NORMAL band (Risk Manager scale: NORMAL below 20, REDUCED 20 to 25, DEFENSIVE 25 to 30, PAUSED above 30), its first sub-20 reading since the Nov 25 spike and a clear improvement from last week's cautious stance. The trend repaired and the stops are reclaimed, so the regime supports long exposure, but the melt-up ran on below-average volume and the November jobs report lands Friday, so this is a hold-and-confirm setup rather than a reason to press size into an event. The paper fleet stays on its existing hold; nothing here changes that. Week ahead: the November jobs report is Friday Dec 4 at 8:30 ET, the first hard labor read into the mid-December Fed meeting; there is no CPI or PPI this week, both come the following week. The next policy event is the December FOMC."
  },
- "psychology": "Today's open was a trap. Price poked below the opening range at 10:14 ET, snapped back inside one minute later, then ran to new highs. If you shorted that break, you got run over. On a quiet, low-news day the first move out of the range often fails. Wait for the second test or a full hourly close beyond a level before you trust it. Patience beat prediction today.",
+ "psychology": "The trap today is the opposite of Friday's. When markets are falling you fear losses; when they melt up quietly you fear missing out. A low-volume drift to the highs feels safe, which is exactly why it is easy to chase the last candle and pay the worst price of the day. The disciplined move is to let the trend-repair close prove itself with follow-through rather than buying strength just because it kept going. If you sat out the whole move and feel the pull to jump in now, that pull is the feeling to manage rather than the signal to act on.",
  "fullReport": [
   {
    "title": "Market Regime Snapshot (6-Axis)",
-   "html": "<div class='table-wrap'><table><thead><tr><th>Axis</th><th>Read</th><th>Confidence</th></tr></thead><tbody><tr><td>Direction</td><td>Risk-on, equities leading. The Nasdaq (MNQ) and S&amp;P (MES) both closed above their rising 1-hour trend stops and the Nasdaq reclaimed 27,000. Gold and crude closed below their falling stops, so metals and energy split away from stocks.</td><td>Medium-High</td></tr><tr><td>Volatility</td><td>Falling. VIX closed 22.12, down about 7%, a third straight down day off the Nov 25 spike of 34.95. ATR is contracting (Nasdaq 148 points against 177 Friday).</td><td>High</td></tr><tr><td>Session</td><td>HTA OPEN broke down out of the opening range at 10:14 ET, then closed back inside one minute later (a bear trap) and ran to the 27,238 session high.</td><td>Medium</td></tr><tr><td>Inventory</td><td>Balanced to long. The indices spent the day above the opening range and faded into the close, finishing right at the session average price.</td><td>Medium</td></tr><tr><td>Event</td><td>No scheduled release. Month-end rebalancing into the close on the first full-volume session back from the holiday.</td><td>High</td></tr><tr><td>Liquidity</td><td>Back toward normal. Session volume ran about 0.8 to 1.0 times the 20-day average, fuller than Friday's half day.</td><td>Medium-High</td></tr></tbody></table></div>"
+   "html": "<table style='width:100%;border-collapse:collapse;font-size:13px'><thead><tr><th style='text-align:left;padding:6px;border-bottom:1px solid #1E3640'>Axis</th><th style='text-align:left;padding:6px;border-bottom:1px solid #1E3640'>Read</th><th style='text-align:left;padding:6px;border-bottom:1px solid #1E3640'>Confidence</th></tr></thead><tbody><tr><td style='padding:6px;border-bottom:1px solid #16242b'>Direction</td><td style='padding:6px;border-bottom:1px solid #16242b'>Trend repair confirmed. NQ and ES both closed back above their hourly ATR stops and their 50-hour averages on the day, so the short-term trend flipped up across the equity boards. The one caveat is the quiet volume behind the move.</td><td style='padding:6px;border-bottom:1px solid #16242b'>High</td></tr><tr><td style='padding:6px;border-bottom:1px solid #16242b'>Volatility</td><td style='padding:6px;border-bottom:1px solid #16242b'>Falling and now calm. The VIX dropped another 12 percent to 19.3 and broke back under 20, the first sub-20 close since the Nov 25 fear spike. Hourly ranges narrowed through the session.</td><td style='padding:6px;border-bottom:1px solid #16242b'>High</td></tr><tr><td style='padding:6px;border-bottom:1px solid #16242b'>Session</td><td style='padding:6px;border-bottom:1px solid #16242b'>Trend-up grind. All four boards broke up from the opening range near 9:45 ET; the indices held the break and drifted higher into the close instead of reversing.</td><td style='padding:6px;border-bottom:1px solid #16242b'>High</td></tr><tr><td style='padding:6px;border-bottom:1px solid #16242b'>Inventory</td><td style='padding:6px;border-bottom:1px solid #16242b'>Buyers in control. Both indices closed in the top quarter of the day's range (NQ closed 27,572 against a 27,614 high), so the bulls held the tape into the bell.</td><td style='padding:6px;border-bottom:1px solid #16242b'>Medium</td></tr><tr><td style='padding:6px;border-bottom:1px solid #16242b'>Event</td><td style='padding:6px;border-bottom:1px solid #16242b'>Quiet. JOLTS job openings were the only scheduled print and passed without a reaction; the November jobs report Friday is the week's real event.</td><td style='padding:6px;border-bottom:1px solid #16242b'>Medium</td></tr><tr><td style='padding:6px;border-bottom:1px solid #16242b'>Liquidity</td><td style='padding:6px;border-bottom:1px solid #16242b'>Improving as the VIX falls under 20, though the grind higher ran on below-average volume, so depth is returning but conviction is still light.</td><td style='padding:6px;border-bottom:1px solid #16242b'>Medium</td></tr></tbody></table>"
   },
   {
    "title": "NY Opening Range / HTA OPEN",
-   "html": "<div class='table-wrap'><table><thead><tr><th>Item</th><th>Read</th></tr></thead><tbody><tr><td>Opening range</td><td>High 27,101 | Low 26,928.5 | Width 172.5 pts (0.64%)</td></tr><tr><td>Break direction</td><td>DOWN at 10:14 ET near 26,924, then full-body close back inside at 10:15 ET (bear trap); ran to the 27,238 high</td></tr><tr><td>Session VWAP</td><td>NYVWAP 27,090 (close finished on it); HOF VWAP 27,100. 1-min volume unavailable, so these are unweighted typical-price means</td></tr><tr><td>Playbook signals</td><td>Back-in-range reversal printed but BIR is filtered on Mondays (look-only); MID long off the OR low eligible in the first hour; no short hand-off (down-break failed)</td></tr><tr><td>Filters</td><td>Monday blocks BIR. Not Wednesday, no CPI or FOMC, so HOF, MID and BNC were eligible</td></tr></tbody></table></div>"
+   "html": "<table style='width:100%;border-collapse:collapse;font-size:13px'><thead><tr><th style='text-align:left;padding:6px;border-bottom:1px solid #1E3640'>Field</th><th style='text-align:left;padding:6px;border-bottom:1px solid #1E3640'>Value</th></tr></thead><tbody><tr><td style='padding:6px;border-bottom:1px solid #16242b'>OR High</td><td style='padding:6px;border-bottom:1px solid #16242b'>27,266</td></tr><tr><td style='padding:6px;border-bottom:1px solid #16242b'>OR Low</td><td style='padding:6px;border-bottom:1px solid #16242b'>27,140</td></tr><tr><td style='padding:6px;border-bottom:1px solid #16242b'>OR Width</td><td style='padding:6px;border-bottom:1px solid #16242b'>125.5 pts</td></tr><tr><td style='padding:6px;border-bottom:1px solid #16242b'>Break direction</td><td style='padding:6px;border-bottom:1px solid #16242b'>UP at 09:45 ET, held the break</td></tr><tr><td style='padding:6px;border-bottom:1px solid #16242b'>NYVWAP</td><td style='padding:6px;border-bottom:1px solid #16242b'>27,455 (close 27,572, above)</td></tr><tr><td style='padding:6px;border-bottom:1px solid #16242b'>HOF VWAP</td><td style='padding:6px;border-bottom:1px solid #16242b'>27,465 (held, long-biased)</td></tr><tr><td style='padding:6px;border-bottom:1px solid #16242b'>Signals fired</td><td style='padding:6px;border-bottom:1px solid #16242b'>None; trend-up day, no short-only setup</td></tr><tr><td style='padding:6px;border-bottom:1px solid #16242b'>Filters</td><td style='padding:6px;border-bottom:1px solid #16242b'>Tuesday blocks none; BIR, HOF, MID, BNC eligible; no CPI, no FOMC</td></tr></tbody></table>"
   },
   {
-   "title": "Momentum Breakout (Regime Filter)",
-   "html": "<div class='table-wrap'><table><thead><tr><th>Symbol</th><th>Signal</th><th>ROC(12) %</th><th>RVOL</th><th>EMA(50)</th><th>Regime</th><th>Note</th></tr></thead><tbody><tr><td>MNQ</td><td>NO SIGNAL</td><td>+0.12</td><td>light</td><td>26,791</td><td>OK</td><td>ROC below the 1.0 threshold</td></tr><tr><td>MES</td><td>NO SIGNAL</td><td>-0.10</td><td>light</td><td>7,311</td><td>OK</td><td>ROC negative</td></tr><tr><td>MGC</td><td>NO SIGNAL</td><td>-0.79</td><td>light</td><td>3,660</td><td>BLOCKED</td><td>price below EMA50</td></tr><tr><td>MCL</td><td>NO SIGNAL</td><td>-1.24</td><td>light</td><td>83.81</td><td>BLOCKED</td><td>price below EMA50</td></tr></tbody></table></div>"
+   "title": "Momentum Breakout",
+   "html": "<table style='width:100%;border-collapse:collapse;font-size:13px'><thead><tr><th style='text-align:left;padding:6px;border-bottom:1px solid #1E3640'>Field</th><th style='text-align:left;padding:6px;border-bottom:1px solid #1E3640'>Value</th></tr></thead><tbody><tr><td style='padding:6px;border-bottom:1px solid #16242b'>Signal</td><td style='padding:6px;border-bottom:1px solid #16242b'>NO SIGNAL (all boards)</td></tr><tr><td style='padding:6px;border-bottom:1px solid #16242b'>Regime filter</td><td style='padding:6px;border-bottom:1px solid #16242b'>OPEN on NQ, MES, crude; BLOCKED on gold (below 50-hr avg)</td></tr><tr><td style='padding:6px;border-bottom:1px solid #16242b'>ROC(12)</td><td style='padding:6px;border-bottom:1px solid #16242b'>NQ +1.42%, MES +0.68%, crude +3.32%, gold -1.12%</td></tr><tr><td style='padding:6px;border-bottom:1px solid #16242b'>RVOL</td><td style='padding:6px;border-bottom:1px solid #16242b'>NQ 1.02x, MES 0.94x, crude 1.19x (all under the 1.5 trigger)</td></tr><tr><td style='padding:6px;border-bottom:1px solid #16242b'>EMA50 (MNQ)</td><td style='padding:6px;border-bottom:1px solid #16242b'>27,126 (price above)</td></tr><tr><td style='padding:6px;border-bottom:1px solid #16242b'>Why no signal</td><td style='padding:6px;border-bottom:1px solid #16242b'>Trend present, volume under the 1.5 relative-volume trigger</td></tr></tbody></table>"
   },
   {
-   "title": "AVWAP Deviation Band Reversal",
-   "html": "<div class='table-wrap'><table><thead><tr><th>Symbol</th><th>AVWAP</th><th>plus/minus 1s</th><th>plus/minus 2s</th><th>plus/minus 3s</th><th>Zone</th></tr></thead><tbody><tr><td>MNQ</td><td>27,062</td><td>27,133 / 26,991</td><td>27,204 / 26,920</td><td>27,275 / 26,849</td><td>Inside 1s (normal)</td></tr><tr><td>MES</td><td>7,348</td><td>7,359 / 7,338</td><td>7,370 / 7,327</td><td>7,381 / 7,316</td><td>Inside 1s (normal)</td></tr><tr><td>MGC</td><td>3,664</td><td>3,673 / 3,655</td><td>3,682 / 3,646</td><td>3,691 / 3,637</td><td>Between 1s and 2s below</td></tr><tr><td>MCL</td><td>83.58</td><td>84.22 / 82.94</td><td>84.87 / 82.30</td><td>85.51 / 81.65</td><td>Between 1s and 2s below</td></tr></tbody></table></div><p>No reversion-grade (2s or 3s) touch on any symbol today. Price held inside 1 sigma on the indices.</p>"
+   "title": "AVWAP Deviation Band",
+   "html": "<table style='width:100%;border-collapse:collapse;font-size:13px'><thead><tr><th style='text-align:left;padding:6px;border-bottom:1px solid #1E3640'>Field</th><th style='text-align:left;padding:6px;border-bottom:1px solid #1E3640'>Value</th></tr></thead><tbody><tr><td style='padding:6px;border-bottom:1px solid #16242b'>AVWAP (session anchor)</td><td style='padding:6px;border-bottom:1px solid #16242b'>27,515</td></tr><tr><td style='padding:6px;border-bottom:1px solid #16242b'>+2s / -2s</td><td style='padding:6px;border-bottom:1px solid #16242b'>27,615 / 27,415</td></tr><tr><td style='padding:6px;border-bottom:1px solid #16242b'>+3s / -3s</td><td style='padding:6px;border-bottom:1px solid #16242b'>27,664 / 27,365</td></tr><tr><td style='padding:6px;border-bottom:1px solid #16242b'>Sigma</td><td style='padding:6px;border-bottom:1px solid #16242b'>50</td></tr><tr><td style='padding:6px;border-bottom:1px solid #16242b'>Price zone</td><td style='padding:6px;border-bottom:1px solid #16242b'>Between +1 and +2 sigma (stretched, not exhausted)</td></tr><tr><td style='padding:6px;border-bottom:1px solid #16242b'>Reversion-grade touches</td><td style='padding:6px;border-bottom:1px solid #16242b'>None; rode the upper bands in an uptrend</td></tr></tbody></table>"
   },
   {
    "title": "Yesterday's Map: Marked",
-   "html": "<div class='table-wrap'><table><thead><tr><th>#</th><th>If (from the Nov 27 map)</th><th>Result</th><th>Grade</th><th>Measured note</th></tr></thead><tbody><tr><td>1</td><td>MNQ holds above the 26,342 ATR stop and the 26,535 AVWAP (hourly closes)</td><td>TRIGGERED</td><td>PLAYED OUT</td><td>MNQ held both all session and pressed through 26,828 and 27,000, tagging the 27,238 session high.</td></tr><tr><td>2</td><td>MNQ loses the 26,342 ATR stop on 2 hourly closes</td><td>NOT TRIGGERED</td><td>-</td><td>MNQ never came near it; the session low was 26,885, well above the stop.</td></tr><tr><td>3</td><td>MES holds the 7,239 ATR stop and the 7,277 AVWAP</td><td>TRIGGERED</td><td>PLAYED OUT</td><td>MES held both, exceeded the 7,321 high (session high 7,384) and tapped the 7,350 psych.</td></tr><tr><td>4</td><td>February gold reclaims the 3,702 ATR stop on 2 hourly closes (two-way)</td><td>TRIGGERED</td><td>MIXED</td><td>Gold reclaimed 3,702 overnight and ran past the 3,713 target to 3,731, then failed back below 3,702 and closed at the 3,650 psych (3,651.7). Both sides paid.</td></tr><tr><td>5</td><td>Crude holds above the 83.25 AVWAP (two-way)</td><td>TRIGGERED</td><td>MIXED</td><td>Crude retested the 84.30 stop early (high 84.85) but could not close above it, then lost the 83.25 AVWAP and the 82.56 prior low, printing 82.28 toward the 82 psych and closing 82.59.</td></tr></tbody></table></div><p>Score: 4 of 5 triggered (2 played out, 2 mixed, 0 failed, 1 not triggered). Month-to-date: 72 of 95 rows triggered.</p>"
+   "html": "<table style='width:100%;border-collapse:collapse;font-size:13px'><thead><tr><th style='text-align:left;padding:6px;border-bottom:1px solid #1E3640'>IF (prior scenario)</th><th style='text-align:left;padding:6px;border-bottom:1px solid #1E3640'>Bias</th><th style='text-align:left;padding:6px;border-bottom:1px solid #1E3640'>Status</th><th style='text-align:left;padding:6px;border-bottom:1px solid #1E3640'>Grade</th><th style='text-align:left;padding:6px;border-bottom:1px solid #1E3640'>What happened</th></tr></thead><tbody><tr><td style='padding:6px;border-bottom:1px solid #16242b'>MNQ holds above the 26,815 ATR stop and the 27,000 psych (hourly closes)</td><td style='padding:6px;border-bottom:1px solid #16242b'>Up while above 27,000</td><td style='padding:6px;border-bottom:1px solid #16242b'>TRIGGERED</td><td style='padding:6px;border-bottom:1px solid #16242b'>PLAYED OUT</td><td style='padding:6px;border-bottom:1px solid #16242b'>MNQ opened the session at 27,218 and held above both the 26,815 stop and the 27,000 round all day. It cleared the prior 27,238 high and the 27,500 round and closed 27,572, right at the upper end of the scenario.</td></tr><tr><td style='padding:6px;border-bottom:1px solid #16242b'>MNQ loses the 27,000 psych and the 27,062 AVWAP on 2 hourly closes</td><td style='padding:6px;border-bottom:1px solid #16242b'>Down below 27,000</td><td style='padding:6px;border-bottom:1px solid #16242b'>NOT TRIGGERED</td><td style='padding:6px;border-bottom:1px solid #16242b'>-</td><td style='padding:6px;border-bottom:1px solid #16242b'>Price never traded back to 27,000. The RTH low was 27,140, so the down scenario never set up.</td></tr><tr><td style='padding:6px;border-bottom:1px solid #16242b'>MES holds the 7,309 ATR stop and the 7,348 AVWAP</td><td style='padding:6px;border-bottom:1px solid #16242b'>Neutral-up above 7,348</td><td style='padding:6px;border-bottom:1px solid #16242b'>TRIGGERED</td><td style='padding:6px;border-bottom:1px solid #16242b'>PLAYED OUT</td><td style='padding:6px;border-bottom:1px solid #16242b'>MES held the 7,309 stop and the 7,348 AVWAP, cleared the 7,384 prior high and the 7,400 round, and closed 7,418.</td></tr><tr><td style='padding:6px;border-bottom:1px solid #16242b'>February gold stays below the 3,700 ATR stop</td><td style='padding:6px;border-bottom:1px solid #16242b'>Two-way around 3,700</td><td style='padding:6px;border-bottom:1px solid #16242b'>TRIGGERED</td><td style='padding:6px;border-bottom:1px solid #16242b'>PLAYED OUT</td><td style='padding:6px;border-bottom:1px solid #16242b'>Gold stayed under 3,700 the whole session (high 3,679.5), worked the short side toward the 3,634 area as the row described, tagged a 3,620 low and closed 3,634.9. There was no 3,700 reclaim.</td></tr><tr><td style='padding:6px;border-bottom:1px solid #16242b'>Crude stays below the 83.58 AVWAP and the 84.16 stop</td><td style='padding:6px;border-bottom:1px solid #16242b'>Down while below 83.58</td><td style='padding:6px;border-bottom:1px solid #16242b'>NOT TRIGGERED</td><td style='padding:6px;border-bottom:1px solid #16242b'>-</td><td style='padding:6px;border-bottom:1px solid #16242b'>The down-while-below scenario never set up. Crude ran higher from the open, reclaimed both the 83.58 AVWAP and the 84.16 stop, and closed 86.27, up 4.5 percent, the opposite of the short read.</td></tr></tbody></table>"
   },
   {
-   "title": "Tomorrow's Map (for Tuesday Dec 1)",
-   "html": "<div class='table-wrap'><table><thead><tr><th>#</th><th>If</th><th>Then</th><th>Bias</th><th>Levels</th></tr></thead><tbody><tr><td>1</td><td>MNQ holds above the 26,815 ATR stop and the 27,000 psych (hourly closes)</td><td>the uptrend can retest the 27,238 session high and press the 27,500 round.</td><td>Up while above 27,000</td><td>27,000 / 27,500</td></tr><tr><td>2</td><td>MNQ loses the 27,000 psych and the 27,062 AVWAP on 2 hourly closes</td><td>the move stalls and the 26,885 session low and the 26,815 stop come back in play.</td><td>Down below 27,000</td><td>27,000 / 26,815</td></tr><tr><td>3</td><td>MES holds the 7,309 ATR stop and the 7,348 AVWAP</td><td>it can retest the 7,384 high and the 7,400 psych; losing 7,348 points back toward the 7,310 prior close.</td><td>Neutral-up above 7,348</td><td>7,348 / 7,400</td></tr><tr><td>4</td><td>February gold stays below the 3,700 ATR stop</td><td>the short-side read holds toward the 3,634 session low and the 3,600 psych; a reclaim of 3,700 on 2 hourly closes flips it back toward the 3,731 overnight high.</td><td>Two-way around 3,700</td><td>3,700 / 3,600</td></tr><tr><td>5</td><td>Crude stays below the 83.58 AVWAP and the 84.16 stop</td><td>the downtrend can work the 82 psych and the 82.28 low; reclaiming 83.58 opens a retest of the 84.16 stop.</td><td>Down while below 83.58</td><td>82.00 / 83.58</td></tr></tbody></table></div><p>HTA OPEN filters for Tuesday Dec 1: it is a Tuesday, so BIR (back-in-range) is eligible again. It is not a Wednesday and there is no CPI or FOMC, so HOF (hand-off), MID (midrange) and BNC (bounce) are also eligible. All four playbooks are on.</p><p>Calendar: the data calendar restarts this week. The ISM manufacturing survey is due Tuesday Dec 1, ADP and the ISM services survey land midweek, and the monthly jobs report is due Friday Dec 4. The next Federal Reserve decision lands in mid-December. A normal full-volume week.</p>"
+   "title": "Tomorrow's Map (for Wednesday, December 2)",
+   "html": "<table style='width:100%;border-collapse:collapse;font-size:13px'><thead><tr><th style='text-align:left;padding:6px;border-bottom:1px solid #1E3640'>IF</th><th style='text-align:left;padding:6px;border-bottom:1px solid #1E3640'>THEN</th><th style='text-align:left;padding:6px;border-bottom:1px solid #1E3640'>BIAS</th><th style='text-align:left;padding:6px;border-bottom:1px solid #1E3640'>Levels</th></tr></thead><tbody><tr><td style='padding:6px;border-bottom:1px solid #16242b'>MNQ holds above the 27,233 ATR stop and the 27,500 psych (2 hourly closes)</td><td style='padding:6px;border-bottom:1px solid #16242b'>The trend repair holds and the 27,614 session high and the 28,000 round come into range; the stop keeps trailing up.</td><td style='padding:6px;border-bottom:1px solid #16242b'>Up while above 27,500</td><td style='padding:6px;border-bottom:1px solid #16242b'>27,233 / 28,000</td></tr><tr><td style='padding:6px;border-bottom:1px solid #16242b'>MNQ loses the 27,500 psych and the 27,455 NYVWAP (2 hourly closes)</td><td style='padding:6px;border-bottom:1px solid #16242b'>The push stalls back toward the 27,233 stop and the 27,140 session low; losing the stop reopens the downside.</td><td style='padding:6px;border-bottom:1px solid #16242b'>Down below 27,500</td><td style='padding:6px;border-bottom:1px solid #16242b'>27,500 / 27,233</td></tr><tr><td style='padding:6px;border-bottom:1px solid #16242b'>MES holds above the 7,362 ATR stop and the 7,400 psych</td><td style='padding:6px;border-bottom:1px solid #16242b'>It can press the 7,428 session high and the 7,500 round; losing 7,362 reopens the 7,359 session low.</td><td style='padding:6px;border-bottom:1px solid #16242b'>Up while above 7,400</td><td style='padding:6px;border-bottom:1px solid #16242b'>7,362 / 7,500</td></tr><tr><td style='padding:6px;border-bottom:1px solid #16242b'>February gold reclaims the 3,656 average and the 3,676 stop (2 hourly closes)</td><td style='padding:6px;border-bottom:1px solid #16242b'>The first repair for gold begins toward the 3,704 overnight high; staying below keeps the 3,620 low and the 3,600 psych in play.</td><td style='padding:6px;border-bottom:1px solid #16242b'>Two-way around 3,676</td><td style='padding:6px;border-bottom:1px solid #16242b'>3,676 / 3,600</td></tr><tr><td style='padding:6px;border-bottom:1px solid #16242b'>Crude holds above the 84.75 stop and the 85 psych</td><td style='padding:6px;border-bottom:1px solid #16242b'>The reclaim extends toward the 87.08 session high and the 90 round; losing 84.75 flips it back toward the 84.38 average.</td><td style='padding:6px;border-bottom:1px solid #16242b'>Up while above 85</td><td style='padding:6px;border-bottom:1px solid #16242b'>84.75 / 90</td></tr></tbody></table>"
   },
   {
    "title": "Tomorrow's Range Read",
-   "html": "<div class='table-wrap'><table><thead><tr><th>Market</th><th>Today's range (pts)</th><th>Tomorrow, similar past days (pts)</th><th>Tomorrow, plain average (pts)</th><th>Busy open to watch</th><th>Tonight's label</th></tr></thead><tbody><tr><td>MNQ</td><td>345.75</td><td>717.25</td><td>816.0</td><td>258.75 pts in 09:30-10:00 ET (04:30-05:00 HST)</td><td>Quiet day</td></tr><tr><td>MES</td><td>69.25</td><td>123.5</td><td>140.5</td><td>45.0 pts in 09:30-10:00 ET (04:30-05:00 HST)</td><td>Quiet day</td></tr><tr><td>MGC</td><td>37.3</td><td>64.4</td><td>70.9</td><td>25.7 pts in 08:20-08:50 ET (03:20-03:50 HST)</td><td>None</td></tr></tbody></table></div><p>How to use it: size your stops and targets to fit the range you expect. It tells you how big the day may be. It does not tell you which way it goes.</p><p>Busy open: if the first 30 minutes cover at least the number shown, expect a wider day than normal. Give trades more room.</p><p>Quiet day: today was the narrowest of the last 7 sessions. The next day is usually wider than today, but often still smaller than an average day.</p><p>These are observations from past price data, not trade signals. HTA is still checking these rules on live days.</p>"
+   "html": "<table style='width:100%;border-collapse:collapse;font-size:13px'><thead><tr><th style='text-align:left;padding:6px;border-bottom:1px solid #1E3640'>Market</th><th style='text-align:left;padding:6px;border-bottom:1px solid #1E3640'>Today's range (points)</th><th style='text-align:left;padding:6px;border-bottom:1px solid #1E3640'>Wednesday, similar past days (points)</th><th style='text-align:left;padding:6px;border-bottom:1px solid #1E3640'>Wednesday, plain average (points)</th><th style='text-align:left;padding:6px;border-bottom:1px solid #1E3640'>Busy open to watch</th><th style='text-align:left;padding:6px;border-bottom:1px solid #1E3640'>Tonight's label</th></tr></thead><tbody><tr><td style='padding:6px;border-bottom:1px solid #16242b'>MNQ</td><td style='padding:6px;border-bottom:1px solid #16242b'>473.0</td><td style='padding:6px;border-bottom:1px solid #16242b'>693.0</td><td style='padding:6px;border-bottom:1px solid #16242b'>791.75</td><td style='padding:6px;border-bottom:1px solid #16242b'>447.0 pts in 09:30-10:00 ET (04:30-05:00 HST)</td><td style='padding:6px;border-bottom:1px solid #16242b'>EXTREME_CLOSE (top)</td></tr><tr><td style='padding:6px;border-bottom:1px solid #16242b'>MES</td><td style='padding:6px;border-bottom:1px solid #16242b'>68.75</td><td style='padding:6px;border-bottom:1px solid #16242b'>123.25</td><td style='padding:6px;border-bottom:1px solid #16242b'>135.5</td><td style='padding:6px;border-bottom:1px solid #16242b'>63.5 pts in 09:30-10:00 ET (04:30-05:00 HST)</td><td style='padding:6px;border-bottom:1px solid #16242b'>QUIET_BUT_WIDER</td></tr><tr><td style='padding:6px;border-bottom:1px solid #16242b'>MGC</td><td style='padding:6px;border-bottom:1px solid #16242b'>65.4</td><td style='padding:6px;border-bottom:1px solid #16242b'>64.7</td><td style='padding:6px;border-bottom:1px solid #16242b'>69.7</td><td style='padding:6px;border-bottom:1px solid #16242b'>11.0 pts in 08:20-08:50 ET (03:20-03:50 HST)</td><td style='padding:6px;border-bottom:1px solid #16242b'>EXTREME_CLOSE (bottom)</td></tr></tbody></table>"
   }
  ],
  "tomorrowsMap": [
   {
-   "if": "MNQ holds above the 26,815 ATR stop and the 27,000 psych (hourly closes)",
-   "then": "the uptrend can retest the 27,238 session high and press the 27,500 round.",
-   "bias": "Up while above 27,000",
-   "level": "27,000 / 27,500"
+   "if": "MNQ holds above the 27,233 ATR stop and the 27,500 psych (2 hourly closes)",
+   "then": "The trend repair holds and the 27,614 session high and the 28,000 round come into range; the stop keeps trailing up.",
+   "bias": "Up while above 27,500",
+   "level": "27,233 / 28,000"
   },
   {
-   "if": "MNQ loses the 27,000 psych and the 27,062 AVWAP on 2 hourly closes",
-   "then": "the move stalls and the 26,885 session low and the 26,815 stop come back in play.",
-   "bias": "Down below 27,000",
-   "level": "27,000 / 26,815"
+   "if": "MNQ loses the 27,500 psych and the 27,455 NYVWAP (2 hourly closes)",
+   "then": "The push stalls back toward the 27,233 stop and the 27,140 session low; losing the stop reopens the downside.",
+   "bias": "Down below 27,500",
+   "level": "27,500 / 27,233"
   },
   {
-   "if": "MES holds the 7,309 ATR stop and the 7,348 AVWAP",
-   "then": "it can retest the 7,384 high and the 7,400 psych; losing 7,348 points back toward the 7,310 prior close.",
-   "bias": "Neutral-up above 7,348",
-   "level": "7,348 / 7,400"
+   "if": "MES holds above the 7,362 ATR stop and the 7,400 psych",
+   "then": "It can press the 7,428 session high and the 7,500 round; losing 7,362 reopens the 7,359 session low.",
+   "bias": "Up while above 7,400",
+   "level": "7,362 / 7,500"
   },
   {
-   "if": "February gold stays below the 3,700 ATR stop",
-   "then": "the short-side read holds toward the 3,634 session low and the 3,600 psych; a reclaim of 3,700 on 2 hourly closes flips it back toward the 3,731 overnight high.",
-   "bias": "Two-way around 3,700",
-   "level": "3,700 / 3,600"
+   "if": "February gold reclaims the 3,656 average and the 3,676 stop (2 hourly closes)",
+   "then": "The first repair for gold begins toward the 3,704 overnight high; staying below keeps the 3,620 low and the 3,600 psych in play.",
+   "bias": "Two-way around 3,676",
+   "level": "3,676 / 3,600"
   },
   {
-   "if": "Crude stays below the 83.58 AVWAP and the 84.16 stop",
-   "then": "the downtrend can work the 82 psych and the 82.28 low; reclaiming 83.58 opens a retest of the 84.16 stop.",
-   "bias": "Down while below 83.58",
-   "level": "82.00 / 83.58"
+   "if": "Crude holds above the 84.75 stop and the 85 psych",
+   "then": "The reclaim extends toward the 87.08 session high and the 90 round; losing 84.75 flips it back toward the 84.38 average.",
+   "bias": "Up while above 85",
+   "level": "84.75 / 90"
   }
  ],
  "yesterdaysMapScore": {
   "rows": 5,
-  "triggered": 4,
-  "playedOut": 2,
-  "mixed": 2,
+  "triggered": 3,
+  "playedOut": 3,
+  "mixed": 0,
   "failed": 0,
-  "notTriggered": 1,
-  "note": "Published in the Nov 27 report for the Monday Nov 30 session. The indices played out cleanly to the upside (both held their stops and exceeded their targets). Gold and crude were two-way rows and both paid on both sides, so they grade mixed."
+  "notTriggered": 2,
+  "note": "Published in the Nov 30 report for the Dec 1 session. The two equity hold-above rows played out cleanly to the upside, gold's stays-below-3,700 row played out on the short side, and the two down rows (MNQ losing 27,000 and crude staying below its stop) never set up because the tape was risk-on."
  },
  "mapTallyMTD": {
-  "rows": 95,
-  "triggered": 72,
-  "playedOut": 43,
-  "mixed": 26,
-  "failed": 3
+  "rows": 5,
+  "triggered": 3,
+  "playedOut": 3,
+  "mixed": 0,
+  "failed": 0
  },
  "charts": [
-  "charts/chart-mnq-1hr-2026-11-30.png",
-  "charts/chart-mes-1hr-2026-11-30.png",
-  "charts/chart-mgc-1hr-2026-11-30.png",
-  "charts/chart-mcl-1hr-2026-11-30.png"
+  "charts/chart-mnq-1hr-2026-12-01.png",
+  "charts/chart-mes-1hr-2026-12-01.png",
+  "charts/chart-mgc-1hr-2026-12-01.png",
+  "charts/chart-mcl-1hr-2026-12-01.png"
  ]
 }
