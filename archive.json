@@ -707,6 +707,13 @@
     "summary": "Risk-on follow-through on jobs day. The July payrolls report cleared at 8:30 AM ET and stocks rallied. NQ reclaimed its trend and closed 29,841 (+1.14%); ES flipped its trend back long and closed 7,777.25 (+0.59%), so the laggard caught up. All four opening ranges broke down first at the US open, a quick shakeout, then the indices reversed and ran higher into the close. Gold was the standout, ripping +2.37% to 4,368.5 and flipping its trend long, with spot gold +2.39% and silver +3.19%. Crude gave back -1.48% to 77.09 after Thursday's spike but held just above its stop. The VIX eased to 14.90 and the 10-year yield slipped to about 4.66%."
   },
   {
+    "date": "December 7, 2026",
+    "dayOfWeek": "Monday",
+    "regime": "Risk-Off (Elevated Volatility)",
+    "regimeClass": "risk-off",
+    "summary": "<strong>The sell-off carried into Monday and this time there was no safe-haven offset: every board closed lower on the one-hour trend ahead of Wednesday's Fed.</strong> The Nasdaq lost another 1.6 percent to 26,490 and the S and P 1.0 percent to 7,231, both still below their one-hour stops and 50-hour averages. Crude took the worst of it, down 2.4 percent to 81.22 and closing near the session low. Gold, Friday's one green board, stalled: it held the 3,800 psych at 3,806 but its one-hour stop flipped down, so the board that had been the long is no longer trending up. The VIX pushed another 7 percent to 23.3 with a 24.7 intraday high, and the risk throttle stays REDUCED with the December FOMC two days out."
+  },
+  {
     "date": "December 4, 2026",
     "dayOfWeek": "Friday",
     "regime": "Risk-Off (Elevated Volatility)",
