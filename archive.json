@@ -707,6 +707,13 @@
     "summary": "Risk-on follow-through on jobs day. The July payrolls report cleared at 8:30 AM ET and stocks rallied. NQ reclaimed its trend and closed 29,841 (+1.14%); ES flipped its trend back long and closed 7,777.25 (+0.59%), so the laggard caught up. All four opening ranges broke down first at the US open, a quick shakeout, then the indices reversed and ran higher into the close. Gold was the standout, ripping +2.37% to 4,368.5 and flipping its trend long, with spot gold +2.39% and silver +3.19%. Crude gave back -1.48% to 77.09 after Thursday's spike but held just above its stop. The VIX eased to 14.90 and the 10-year yield slipped to about 4.66%."
   },
   {
+    "date": "December 9, 2026",
+    "dayOfWeek": "Wednesday",
+    "regime": "Two-Way (Post-Fed Reclaim)",
+    "regimeClass": "caution",
+    "summary": "<strong>Fed day whipped both ways on the 2:00 pm decision, then closed risk-on: the Nasdaq and gold reclaimed their one-hour stops while the S and P lagged below its stop.</strong> The 2:00 pm decision kicked off a sharp two-way whip: the index boards and gold washed lower into about 2:15 pm, the Nasdaq to a 26,370 low and gold to 3,741, then both reversed hard into the close. The Nasdaq added 0.6 percent to 26,886, reclaiming its one-hour stop for the first time in days and running to a 26,950 high just under 27,000. Gold was the standout, up 2.4 percent to 3,876 on the active February contract, reclaiming its stop and ripping to a 3,879 high. The S and P lagged: it closed flat at 7,264 and stayed below its one-hour stop, so the boards are not yet in agreement. Crude held its reclaim, closing 82.19 above the 82 handle. The VIX eased 5 percent to 20.7 after spiking to 23.3 on the decision. Overnight the indices gave back part of the move ahead of Thursday's CPI."
+  },
+  {
     "date": "December 8, 2026",
     "dayOfWeek": "Tuesday",
     "regime": "Chop (Relief Bounce)",
@@ -740,6 +747,13 @@
     "regime": "Uptrend Intact (Shallow Pause, Metals and Energy Lead)",
     "regimeClass": "constructive",
     "summary": "<strong>The melt-up paused.</strong> The Nasdaq gave back 0.6 percent and the S and P finished flat, but both held well above their hourly trend stops, so the uptrend is intact and just resting. Gold was the story, up 1.5 percent and flipping its hourly trend stop long for the first time in weeks, a clean reclaim of the trend it lost in November. Crude added another 1.3 percent and held above the 84.75 stop it reclaimed yesterday, so energy stayed bid. The VIX fell again to 18.3, a fifth straight down day and well under 20, keeping the risk throttle in the NORMAL band. The equity pullback was shallow and orderly, so there is no warning here yet, though Friday's November jobs report is the real test of whether the trend-repair holds."
+  },
+  {
+    "date": "December 10, 2026",
+    "dayOfWeek": "Thursday",
+    "regime": "Risk-Off (Trend Down, Elevated Volatility)",
+    "regimeClass": "risk-off",
+    "summary": "<strong>The relief rally died and the tape turned.</strong> Nasdaq futures pushed to a fresh 27,033 high in the first hour, then rolled over and lost 1,031 points off that high to close 26,002, down 3.3 percent and back below the one-hour trend line. The S and P fell 2.9 percent and gold dropped 4.2 percent, so there was no safe haven today. The driver was a higher-for-longer repricing: the Fed raised rates Wednesday and signaled more, and this morning's November CPI printed a sticky 3.7 percent, in line with the forecast but still well above target. All four boards closed below their one-hour stops and the VIX jumped 27 percent to 26.4, so this was a broad, one-way risk-off day."
   },
   {
     "date": "December 1, 2026",
