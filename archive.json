@@ -749,6 +749,13 @@
     "summary": "<strong>The melt-up paused.</strong> The Nasdaq gave back 0.6 percent and the S and P finished flat, but both held well above their hourly trend stops, so the uptrend is intact and just resting. Gold was the story, up 1.5 percent and flipping its hourly trend stop long for the first time in weeks, a clean reclaim of the trend it lost in November. Crude added another 1.3 percent and held above the 84.75 stop it reclaimed yesterday, so energy stayed bid. The VIX fell again to 18.3, a fifth straight down day and well under 20, keeping the risk throttle in the NORMAL band. The equity pullback was shallow and orderly, so there is no warning here yet, though Friday's November jobs report is the real test of whether the trend-repair holds."
   },
   {
+    "date": "December 11, 2026",
+    "dayOfWeek": "Friday",
+    "regime": "Reclaim (Stabilizing, Volatility Easing)",
+    "regimeClass": "caution",
+    "summary": "<strong>The flush found a floor and the boards took back their stops.</strong> Nasdaq futures sold to a 25,637 overnight low, then reversed through the cash session to close 26,316, up 1.2 percent and back above the one-hour trend line it lost on Thursday. Gold did the same, down to a 3,661 low before closing green at 3,742, and the S and P reclaimed its stop but closed mid-range, up just 0.2 percent. The VIX dropped 10 percent to 23.6, easing out of the DEFENSIVE band, and this morning's University of Michigan sentiment beat at 55.7 with cooler inflation expectations. Crude was the one board that kept falling, down 5.4 percent to a 75.67 low on Middle East de-escalation and supply-recovery bets."
+  },
+  {
     "date": "December 10, 2026",
     "dayOfWeek": "Thursday",
     "regime": "Risk-Off (Trend Down, Elevated Volatility)",
