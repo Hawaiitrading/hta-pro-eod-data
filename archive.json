@@ -749,6 +749,20 @@
     "summary": "<strong>The melt-up paused.</strong> The Nasdaq gave back 0.6 percent and the S and P finished flat, but both held well above their hourly trend stops, so the uptrend is intact and just resting. Gold was the story, up 1.5 percent and flipping its hourly trend stop long for the first time in weeks, a clean reclaim of the trend it lost in November. Crude added another 1.3 percent and held above the 84.75 stop it reclaimed yesterday, so energy stayed bid. The VIX fell again to 18.3, a fifth straight down day and well under 20, keeping the risk throttle in the NORMAL band. The equity pullback was shallow and orderly, so there is no warning here yet, though Friday's November jobs report is the real test of whether the trend-repair holds."
   },
   {
+    "date": "December 15, 2026",
+    "dayOfWeek": "Tuesday",
+    "regime": "Trend-Down (Risk-Off)",
+    "regimeClass": "risk-off",
+    "summary": "<strong>Day two of the selloff, and a soft PPI could not stop it.</strong> Nasdaq and S&P both closed on their lows below their ATR stops, and crude gave back Monday's bounce and lost its stop too. Gold was the one green board, up about 1.1% and back above its stop, which reads as money moving to safety. VIX pushed to 25.4 from 23.62 last week, so fear is building."
+  },
+  {
+    "date": "December 14, 2026",
+    "dayOfWeek": "Monday",
+    "regime": "Trend-Down (Risk-Off)",
+    "regimeClass": "risk-off",
+    "summary": "<strong>Friday's reclaim failed and the boards rolled over into a trend-down day.</strong> Nasdaq and S&P tagged their upside targets at the open, then lost the stops they reclaimed Friday and flipped short, and gold sold with them. Crude was the lone hold-out, bouncing about 0.9% off Friday's flush. There was no scheduled catalyst, so the move came from positioning."
+  },
+  {
     "date": "December 11, 2026",
     "dayOfWeek": "Friday",
     "regime": "Reclaim (Stabilizing, Volatility Easing)",
